@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+conversations.db
+conversations.db-shm
+conversations.db-wal
